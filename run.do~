@@ -1,0 +1,19 @@
+vlib work
+vlog 32bitadd.v +acc
+vlog alu.v +acc
+vlog comparator.v +acc
+vsim logic.tb +acc
+vsim multiplication.v +acc
+vsim part_2.v +acc
+vsim part_3.v +acc
+vsim sub.v +acc
+vsim 32bitadd_tb.v +acc
+vsim alu_tb.v +acc
+vsim comparartor_tb.v +acc
+vsim logic_tb.v +acc
+vsim multiplication_tb.v +acc
+vsim part_3_tb.v +acc
+vsim sub_tb.v +acc
+
+add wave *
+run -all
